@@ -1,0 +1,54 @@
+Copyright (c) 2026 epstomai. All Rights Reserved.
+
+Blue Protocol 简体中文汉化补丁使用许可协议 (Personal Use Only)
+
+一、许可范围
+本仓库中的简体中文翻译文本、补丁包（.pak）、服务端文本文件（texts.json）、
+词汇表及相关构建/部署脚本（以下统称“本项目”），仅向最终用户授予有限的、
+非独占的、不可转让的个人非商业使用许可：
+- 允许个人玩家直接从本仓库手动下载，并安装至本人本地游戏客户端/服务端中使用。
+
+二、禁止行为
+未经作者书面许可，任何第三方不得进行以下行为：
+1. 在任何第三方启动器、管理器、下载器、整合包或其他工具中内置打包、捆绑、
+   镜像托管、代理分发，或通过脚本/API/直链自动拉取、一键安装本项目；
+2. 将本项目二次上传至其他网站、论坛、网盘或代码仓库进行再分发；
+3. 对本项目进行修改、提取译文或重新打包后对外发布；
+4. 将本项目用于任何商业用途、收费分发或引流捆绑。
+
+三、第三方组件说明
+本项目中包含或引用的第三方开源字体（源泉圆体、狮尾四季春加糖、Noto Sans SC，
+均采用 SIL OFL 协议）及其他上游工具/组件，仍各自遵循其原有许可协议。
+
+四、免责声明
+本项目按“现状”（AS IS）提供，不提供任何明示或暗示的担保。
+
+================================================================================
+
+Personal Use Only License (English Summary)
+
+Copyright (c) 2026 epstomai. All Rights Reserved.
+
+1. Permitted Use:
+   Individual players may manually download and install the Simplified Chinese
+   localization files in this repository (.pak patches, texts.json, glossaries,
+   and scripts) strictly for personal, non-commercial use.
+
+2. Prohibited Use (without prior written permission from the author):
+   - Bundling, mirroring, proxying, redistributing, or integrating this project
+     into any third-party launcher, mod manager, downloader, or repack
+     (including automated downloading or one-click installation via direct links,
+     APIs, or scripts).
+   - Re-uploading or redistributing this project on other websites, forums,
+     cloud drives, or repositories.
+   - Modifying, extracting translations from, or repacking this project for
+     public redistribution.
+   - Any commercial use or monetization.
+
+3. Third-Party Components:
+   Bundled third-party fonts (GenSenRounded, Swei Spring Sugar, Noto Sans SC,
+   licensed under SIL OFL) and upstream components remain subject to their
+   respective original licenses.
+
+4. Disclaimer:
+   This project is provided "AS IS", without warranty of any kind.

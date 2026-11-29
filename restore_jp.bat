@@ -47,7 +47,7 @@ for %%F in (DStars_zh-cn_9_P) do (
     if exist "%MODS%\%%F.sig" del /f /q "%MODS%\%%F.sig"
 )
 
-:: 2. 删除 master-data 汉化 texts.json (Hoshi 无注入 -> 服务端原始日文)
+:: 2. 删除 master-data 汉化 texts.json (移除注入 -> 服务端原始日文)
 echo 正在移除 texts.json (master-data 汉化)...
 if exist "%WIN64%\texts.json" del /f /q "%WIN64%\texts.json"
 

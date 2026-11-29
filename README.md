@@ -4,6 +4,17 @@
 
 本项目的本地化工作直接基于日文原版文本进行翻译与精校，使用了GPT5.5、Opus4.8、Grok4.6、Gemini4 Argon、Opus5.5进行翻译，校对。
 
+## 📜 授权与使用条款 (License & Terms of Use)
+
+本项目采用**仅限个人使用许可**（详见 [LICENSE](./LICENSE)），**保留所有权利（All Rights Reserved）**：
+
+* **允许**：玩家个人非商业用途下，从本仓库手动下载并安装到本地游戏中使用。
+* **禁止**（未经作者书面许可）：
+  * 在任何**第三方启动器、管理器、整合包或工具**中内置打包、镜像托管、代理分发，或通过直链 / API / 脚本**自动下载与一键集成**本汉化包；
+  * 二次上传搬运、修改/提取译文后重新发布，或用于任何商业/收费用途。
+
+> **License Notice (EN):** Copyright © 2026 epstomai. All Rights Reserved. Personal, non-commercial manual installation by individual players only. **Third-party launchers, mod managers, downloaders, and repacks are strictly prohibited** from bundling, mirroring, redistributing, or auto-fetching this patch without prior written permission. See [LICENSE](./LICENSE) for details.
+
 ## 致谢 (Acknowledgements)
 
 特别感谢以下项目和作者在技术架构上的支持：
@@ -26,7 +37,7 @@
     * **地图 / 区域 / 传送点 / NPC名 文本表补全**（修复大量 blank / `NotFoundZoneName`）；
     * **设置 / 系统消息 文本表补全**（修复设置菜单 blank）。
   * `optional/`：**可选 mod**（非汉化，`deploy.bat` 不会自动安装，按需手动启用，见文末）。
-* `server-patch/`：服务端汉化补丁（master-data）：`texts.json`（部署到 `Binaries/Win64/`，由 Hoshi.dll 读取注入）。
+* `server-patch/`：服务端汉化补丁（master-data）：`texts.json`（部署到 `Binaries/Win64/`，用于注入 master-data 汉化文本）。
 * `tools/`：维护者用的构建工具（见文末）。
 * `deploy.bat`：一键部署向导。
 * `restore_jp.bat`：**一键还原日文**（卸载汉化：移除汉化包+`.sig` 与 `texts.json`，恢复日文）。
@@ -54,7 +65,7 @@
 > 但引擎要求 `.sig` 文件存在才会挂载该 `.pak`。任意一个有效的 564B `.sig` 改成对应包名即可。
 
 #### 2. 服务端补丁安装（master-data）
-* 将 `server-patch/texts.json` 复制到游戏 `...\BLUEPROTOCOL\BLUEPROTOCOL\Binaries\Win64\`（由 Hoshi.dll 读取注入 master-data）；
+* 将 `server-patch/texts.json` 复制到游戏 `...\BLUEPROTOCOL\BLUEPROTOCOL\Binaries\Win64\`（用于注入 master-data 汉化文本）；
   若用其他本地 Patcher，可把 `server-patch` 文件夹放在 patcher 工具同级目录。
   *(`deploy.bat` 已自动完成此步)*
 
